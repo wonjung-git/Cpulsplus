@@ -14,7 +14,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="9063번 대지.cpp">
+    <ClCompile Include="14215번 세 막대.cpp">
       <Filter>소스파일</Filter>
     </ClCompile>
   </ItemGroup>
